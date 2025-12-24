@@ -1,0 +1,19 @@
+{
+  "name": "inmemory",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/openai": "^1.2.0",
+    "dotenv": "^17.2.3",
+    "install": "^0.13.0",
+    "langchain": "^1.2.3",
+    "npm": "^11.7.0"
+  }
+}
